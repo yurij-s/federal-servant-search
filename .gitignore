@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# Database / local data
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local datasets
+data/raw/
+data/processed/
+# Segredos locais adicionais
+.env.local
+.env.*.local
+
+# Backups temporários de edição
+*.bak
+# Arquivos brutos locais utilizados na carga experimental
+db/data/
+db/*.csv
+db/*.txt
+
+# Backups e dumps locais
+federal_servant_backups/
+*.dump
+*.backup
+*.dump.partial
+
+# Test result reports
+test_reports/
+
+db/seed.sql
